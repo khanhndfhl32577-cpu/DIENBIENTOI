@@ -1,0 +1,8 @@
+{
+  "name": "Remix Điện Biên 360 — Du lịch \u0026 Ẩm thực Tây Bắc",
+  "description": "Trang web tương tác khám phá danh lam thắng cảnh, di tích lịch sử, góc nhìn 3D và ẩm thực đặc sắc tỉnh Điện Biên dành cho học sinh và du khách.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
